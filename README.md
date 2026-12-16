@@ -3,13 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://ibrea.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-  </a>
+  <a href="https://ibrea.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
   &nbsp;
-  <a href="mailto:ibrahimcanduven1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" />
-  </a>
+  <a href="mailto:ibrahimcanduven1@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" /></a>
 </p>
 
 ## About Me
