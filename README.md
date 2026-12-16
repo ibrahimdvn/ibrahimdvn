@@ -128,10 +128,11 @@ I'm interested in collaborating with international development teams and explori
 I'm particularly interested in remote opportunities and technology-driven companies across Europe.
 
 <p align="left">
-  <a href="https://ibrea.netlify.app/" target="_blank">
+  <a href="https://ibrea.netlify.app/" target="_blank" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
-  <a href="mailto:ibrahimcanduven1@gmail.com">
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:ibrahimcanduven1@gmail.com" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
