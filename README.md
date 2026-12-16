@@ -4,7 +4,7 @@
 
 <h1 align="center">İbrahim Can Düven</h1>
 
-<h3 align="center">Full-Stack Developer | Backend Engineering & Web Technologies</h3>
+<h3 align="center">Backend-Focused Full-Stack Developer | Web Technologies & API Architecture </h3>
 
 <p align="center">
   Building web applications with a focus on backend architecture, API development, database design, and maintainable software.
