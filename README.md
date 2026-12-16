@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpeg" alt="İbrahim Can Düven | Full-Stack Developer" width="100%">
+  <img src="assets/banner.png" alt="İbrahim Can Düven | Full-Stack Developer" width="100%">
 </p>
 
 <h1 align="center">İbrahim Can Düven</h1>
