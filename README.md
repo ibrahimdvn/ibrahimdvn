@@ -1,140 +1,67 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="İbrahim Can Düven — Backend Development, PHP and Laravel, IT Infrastructure" width="100%">
+  <img src="assets/banner.svg" alt="İbrahim Can Düven — Web and Backend Developer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ibrahim-can-d%C3%BCven-8a7480251/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/ibrahimdvn"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="mailto:ibrahimcanduven1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://ibrea.netlify.app/">Portfolio</a> ·
+  <a href="mailto:ibrahimcanduven1@gmail.com">Email</a> ·
+  <a href="https://github.com/ibrahimdvn">GitHub</a>
 </p>
 
-<br>
+## About Me
 
-## 👨🏻‍💻 About Me
+I’m İbrahim Can Düven, a web developer focused on backend engineering. I enjoy turning product requirements into maintainable web applications, with particular attention to API design, data modeling, and reliable database-backed features.
 
-Hi, I’m **İbrahim Can Düven**, a Computer Programming graduate from **Hitit University**. My strongest technical areas are **PHP, Laravel, and MySQL**, which I apply in backend-focused projects.
+I graduated in Computer Programming from Hitit University and took part in an Erasmus program in Šiauliai, Lithuania. That international experience broadened my perspective and strengthened my interest in collaborating across cultures and building for a global technology community.
 
-I also bring experience from inbound and outbound customer operations at **Teleperformance**, where I developed practical communication, active listening, needs-analysis, and problem-solving skills. An **Erasmus experience in Šiauliai, Lithuania** strengthened my interest in building a future in the European technology sector.
+## Core Web Stack
 
-I’m pursuing junior opportunities in **backend development, IT support or technical support, help desk, and IT infrastructure or systems administration**. My long-term career goal is to work in Europe, particularly Lithuania.
+**Backend**
 
-## 🎓 Education
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 
-- **Associate Degree in Computer Programming** — Hitit University
-- **Erasmus experience** — Šiauliai, Lithuania
+**Database**
 
-## 💼 Professional Experience
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-### Teleperformance | Inbound & Outbound Customer Operations
+**Frontend**
 
-My role focused on customer operations and service processes.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-- **Inbound:** Responded to customer requests, clarified needs, identified issues, and worked toward suitable solutions.
-- **Outbound:** Conducted customer communications while following operational procedures and performance targets.
-- **Transferable skills:** Troubleshooting conversations, customer communication, active listening, problem-solving, and operational discipline.
+**Tools & DevOps**
 
-## 🛠 Tech Stack
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![REST_APIs](https://img.shields.io/badge/REST_APIs-4051B5?style=flat)
 
-### Backend Development
-
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-  <img src="https://img.shields.io/badge/Python-05122A?style=flat&logo=python&logoColor=3776AB" alt="Python">
-</p>
-
-`Django`
-
-### Programming Languages
-
-![PHP](https://img.shields.io/badge/PHP-05122A?style=flat&logo=php&logoColor=777BB4)
-![C#](https://img.shields.io/badge/C%23-05122A?style=flat&logo=csharp&logoColor=239120)
-![C++](https://img.shields.io/badge/C%2B%2B-05122A?style=flat&logo=cplusplus&logoColor=00599C)
-![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-05122A?style=flat&logo=python&logoColor=3776AB)
-
-### Database Management
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-</p>
-
-`SQL`
-
-PHP, Laravel, and MySQL are my strongest technical areas. Other technologies represent additional knowledge and interests, not a claim of equal or advanced professional proficiency.
-
-### Frontend Development
-
-`JavaScript` · `HTML5` · `CSS3`
-
-### DevOps & Development Tools
-
-![Docker](https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-05122A?style=flat&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github&logoColor=white)
-
-### IT Infrastructure & Systems
-
-`Windows` · `Microsoft 365` · `Microsoft Azure` · `Computer Networking` · `TCP/IP` · `DNS` · `DHCP` · `Hardware Troubleshooting`
-
-<hr>
-
-## 🌟 Featured Projects
+## Featured Web Projects
 
 ### [CineScope](https://github.com/ibrahimdvn/CineScope)
 
-A Laravel film and TV discovery and community application.
-
-- **Main functionality:** TMDB-powered discovery and search, favorites, community posts and comments, notifications, and an administration area.
-- **Technologies:** PHP, Laravel, Blade, JavaScript, CSS, MySQL / SQLite.
+A Laravel film discovery and community platform. Integrates the TMDB API into a server-rendered experience and organizes application data around relational features.
 
 ### [SkyCast](https://github.com/ibrahimdvn/SkyCast)
 
-A Laravel weather application with a searchable dashboard and account-based features.
+A Laravel weather dashboard powered by Open-Meteo. Uses caching to reduce repeated external API requests and keep forecast views responsive.
 
-- **Main functionality:** Current conditions and forecasts, city search, favorite locations, session-based authentication, and cached weather data.
-- **Technologies:** PHP, Laravel, Blade, JavaScript, Tailwind CSS, MySQL / SQLite, Open-Meteo API.
+### [loop](https://github.com/ibrahimdvn/loop)
+
+A minimal social platform built with Laravel Blade. Focuses on a straightforward MVC structure and persistent community interactions.
 
 ### [SupportDesk](https://github.com/ibrahimdvn/supportdesk)
 
-A full-stack support-ticket project related to my interest in technical support and service workflows.
+A web-based ticketing system centered on role-based authentication, REST API workflows, and structured relationships between users and support tickets.
 
-- **Main functionality:** Ticket and user workflows with authentication and role-oriented support features.
-- **Technologies:** ASP.NET Core Web API, C#, Entity Framework Core, SQLite, React, TypeScript, Vite, Docker.
+## Let's Connect
 
-<hr>
+I’m open to remote web and backend development opportunities and collaborations.
 
-## 📚 Currently Learning
-
-I’m continuing to strengthen my backend development and scalable-systems knowledge through practical projects.
-
-<hr>
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ibrahimdvn&amp;theme=github_dark" alt="GitHub profile summary for ibrahimdvn">
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ibrahimdvn&amp;theme=github_dark" alt="GitHub statistics for ibrahimdvn">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahimdvn&amp;theme=github-dark" alt="GitHub contribution streak for ibrahimdvn">
-</p>
-
-<p align="center">
-  <img width="90%" src="https://ghchart.rshah.org/ibrahimdvn" alt="GitHub contribution activity for ibrahimdvn">
-</p>
-
-<p align="center">
-  <a href="https://github.com/ibrahimdvn?tab=repositories">Browse my repositories</a>
-</p>
-
-<hr>
-
-## 🤝 Let’s Connect
-
-I’m interested in opportunities and conversations related to backend development, IT support, and infrastructure.
-
-- **GitHub:** [@ibrahimdvn](https://github.com/ibrahimdvn)
-- **LinkedIn:** [İbrahim Can Düven](https://www.linkedin.com/in/ibrahim-can-d%C3%BCven-8a7480251/)
+- **Portfolio:** [ibrea.netlify.app](https://ibrea.netlify.app/)
 - **Email:** [ibrahimcanduven1@gmail.com](mailto:ibrahimcanduven1@gmail.com)
+- **GitHub:** [@ibrahimdvn](https://github.com/ibrahimdvn)
