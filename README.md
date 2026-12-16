@@ -1,24 +1,43 @@
+ <p align="center">
+  <img src="assets/banner.jpeg" alt="İbrahim Can Düven — Full-Stack Developer" width="100%">
+</p>
+
+<h1 align="center">İbrahim Can Düven</h1>
+
+<h3 align="center">Full-Stack Developer | Backend-Focused Software Development</h3>
+
 <p align="center">
-  <img src="assets/banner.jpeg" alt="İbrahim Can Düven — Web and Backend Developer" width="100%">
+  Building web applications with a focus on backend architecture, API development, database design, and maintainable software.
 </p>
 
 <p align="center">
-  <a href="https://ibrea.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="mailto:ibrahimcanduven1@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" /></a>
+  <a href="https://ibrea.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"></a>
+  <a href="mailto:ibrahimcanduven1@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"></a>
+  <a href="https://github.com/ibrahimdvn"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
 </p>
-
-<br/>
-
-## About Me
-
-I’m **İbrahim Can Düven**, a web developer focused on **backend engineering**. I enjoy turning product requirements into maintainable web applications, with particular attention to **API design**, **data modeling**, and reliable database-backed features.
-
-I graduated in Computer Programming from **Hitit University** and took part in an Erasmus program in **Šiauliai, Lithuania**. That international experience broadened my perspective and strengthened my interest in collaborating across cultures and building for a global technology community.
 
 ---
 
-## Core Web Stack
+## About Me
+
+I'm **İbrahim Can Düven**, a Full-Stack Developer focused on building structured, maintainable, and database-driven web applications.
+
+My primary interests lie in backend engineering, application architecture, RESTful API development, relational database design, and creating functional user experiences through modern web technologies.
+
+I hold an Associate Degree in Computer Programming from **Hitit University** and participated in the Erasmus+ exchange program in **Šiauliai, Lithuania**. This international experience strengthened my adaptability and interest in working within multicultural and international technology environments.
+
+I approach software development with an emphasis on understanding problems, designing practical solutions, writing maintainable code, and continuously improving my technical skills.
+
+**Current focus:**
+- Full-stack web application development
+- Backend architecture and RESTful API design
+- SQL, relational database modeling, and query optimization
+- Python programming and data analytics
+- Software engineering principles and development workflows
+
+---
+
+## Technical Skills
 
 | Category | Technologies |
 | :--- | :--- |
@@ -29,41 +48,93 @@ I graduated in Computer Programming from **Hitit University** and took part in a
 
 ---
 
-## Featured Web Projects
+## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ibrahimdvn/CineScope">CineScope</a></h3>
-      <p>A Laravel film discovery and community platform. Integrates the <b>TMDB API</b> into a server-rendered experience and organizes application data around relational features.</p>
-      <sub><code>Laravel</code> • <code>MySQL</code> • <code>TMDB API</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ibrahimdvn/SkyCast">SkyCast</a></h3>
-      <p>A Laravel weather dashboard powered by <b>Open-Meteo</b>. Uses caching to reduce repeated external API requests and keep forecast views responsive.</p>
-      <sub><code>Laravel</code> • <code>Caching</code> • <code>REST API</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ibrahimdvn/loop">loop</a></h3>
-      <p>A minimal social platform built with <b>Laravel Blade</b>. Focuses on a straightforward MVC structure and persistent community interactions.</p>
-      <sub><code>PHP</code> • <code>Laravel Blade</code> • <code>MVC</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ibrahimdvn/supportdesk">SupportDesk</a></h3>
-      <p>A web-based ticketing system centered on <b>role-based authentication</b>, REST API workflows, and structured relationships between users and support tickets.</p>
-      <sub><code>Laravel</code> • <code>REST API</code> • <code>Auth & Roles</code></sub>
-    </td>
-  </tr>
-</table>
+### CineScope — Film Discovery Platform
+
+**[View Repository](https://github.com/ibrahimdvn/CineScope)**
+
+A Laravel-based film discovery and community platform integrating external movie data through the TMDB API.
+
+**Technical highlights:**
+- External API integration and data consumption
+- Relational database-driven application structure
+- Backend development using Laravel
+- Server-rendered web application architecture
+
+`Laravel` `PHP` `MySQL` `TMDB API`
+
+---
+
+### SkyCast — Weather Dashboard
+
+**[View Repository](https://github.com/ibrahimdvn/SkyCast)**
+
+A weather dashboard developed with Laravel and powered by the Open-Meteo API, providing weather information through an integrated external data source.
+
+**Technical highlights:**
+- Third-party REST API integration
+- Caching to reduce repetitive external requests
+- Backend data processing
+- Responsive weather information interface
+
+`Laravel` `PHP` `Caching` `REST API`
+
+---
+
+### loop — Social Platform
+
+**[View Repository](https://github.com/ibrahimdvn/loop)**
+
+A minimal social platform built with Laravel Blade, focusing on server-side rendering, MVC architecture, and persistent user interactions.
+
+**Technical highlights:**
+- MVC-based application structure
+- Server-side rendering with Blade
+- Backend-driven application workflows
+- Database-backed social interactions
+
+`PHP` `Laravel` `Blade` `MVC`
+
+---
+
+### SupportDesk — Ticket Management System
+
+**[View Repository](https://github.com/ibrahimdvn/supportdesk)**
+
+A web-based support ticket management system designed around user authentication, role-based access control, and structured ticket management workflows.
+
+**Technical highlights:**
+- Role-based authentication and authorization
+- REST API development
+- Relational data modeling
+- User and support ticket relationships
+
+`Laravel` `PHP` `REST API` `Authentication & Authorization`
+
+---
+
+## Beyond Web Development
+
+I'm also expanding my knowledge in areas that connect software engineering with data and intelligent systems:
+
+- **Data Analytics:** Data analysis, SQL, Python, and statistical thinking.
+- **Machine Learning:** Supervised and unsupervised learning fundamentals.
+- **Deep Learning:** Artificial neural networks and model development.
+- **Artificial Intelligence:** Understanding intelligent systems and their practical applications.
+
+My goal is to develop a strong software engineering foundation while gradually expanding into data-driven and AI-powered applications.
 
 ---
 
 ## Let's Connect
 
-I’m open to remote web and backend development opportunities and collaborations.
+I'm interested in collaborating with international development teams and exploring opportunities in full-stack and backend software development.
 
-- **Portfolio:** [ibrea.netlify.app](https://ibrea.netlify.app/)
-- **Email:** [ibrahimcanduven1@gmail.com](mailto:ibrahimcanduven1@gmail.com)
-- **GitHub:** [@ibrahimdvn](https://github.com/ibrahimdvn)
+I'm particularly interested in remote opportunities and technology-driven companies across Europe.
+
+<p align="left">
+  <a href="https://ibrea.netlify.app/">Portfolio</a> •
+  <a href="https://github.com/ibrahimdvn">GitHub</a> •
+  <a href="mailto:ibrahimcanduven1@gmail.com">Email</a>
+</p>
