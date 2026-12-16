@@ -1,10 +1,10 @@
- <p align="center">
-  <img src="assets/banner.jpeg" alt="İbrahim Can Düven — Full-Stack Developer" width="100%">
+<p align="center">
+  <img src="assets/banner.jpeg" alt="İbrahim Can Düven | Full-Stack Developer" width="100%">
 </p>
 
 <h1 align="center">İbrahim Can Düven</h1>
 
-<h3 align="center">Full-Stack Developer | Backend-Focused Software Development</h3>
+<h3 align="center">Full-Stack Developer | Backend Engineering & Web Technologies</h3>
 
 <p align="center">
   Building web applications with a focus on backend architecture, API development, database design, and maintainable software.
@@ -28,7 +28,7 @@ I hold an Associate Degree in Computer Programming from **Hitit University** and
 
 I approach software development with an emphasis on understanding problems, designing practical solutions, writing maintainable code, and continuously improving my technical skills.
 
-**Current focus:**
+**Current Focus:**
 - Full-stack web application development
 - Backend architecture and RESTful API design
 - SQL, relational database modeling, and query optimization
@@ -50,13 +50,13 @@ I approach software development with an emphasis on understanding problems, desi
 
 ## Featured Projects
 
-### CineScope — Film Discovery Platform
+### CineScope | Film Discovery Platform
 
 **[View Repository](https://github.com/ibrahimdvn/CineScope)**
 
 A Laravel-based film discovery and community platform integrating external movie data through the TMDB API.
 
-**Technical highlights:**
+**Technical Highlights:**
 - External API integration and data consumption
 - Relational database-driven application structure
 - Backend development using Laravel
@@ -64,15 +64,13 @@ A Laravel-based film discovery and community platform integrating external movie
 
 `Laravel` `PHP` `MySQL` `TMDB API`
 
----
-
-### SkyCast — Weather Dashboard
+### SkyCast | Weather Dashboard
 
 **[View Repository](https://github.com/ibrahimdvn/SkyCast)**
 
 A weather dashboard developed with Laravel and powered by the Open-Meteo API, providing weather information through an integrated external data source.
 
-**Technical highlights:**
+**Technical Highlights:**
 - Third-party REST API integration
 - Caching to reduce repetitive external requests
 - Backend data processing
@@ -80,15 +78,13 @@ A weather dashboard developed with Laravel and powered by the Open-Meteo API, pr
 
 `Laravel` `PHP` `Caching` `REST API`
 
----
-
-### loop — Social Platform
+### loop | Social Platform
 
 **[View Repository](https://github.com/ibrahimdvn/loop)**
 
 A minimal social platform built with Laravel Blade, focusing on server-side rendering, MVC architecture, and persistent user interactions.
 
-**Technical highlights:**
+**Technical Highlights:**
 - MVC-based application structure
 - Server-side rendering with Blade
 - Backend-driven application workflows
@@ -96,15 +92,13 @@ A minimal social platform built with Laravel Blade, focusing on server-side rend
 
 `PHP` `Laravel` `Blade` `MVC`
 
----
-
-### SupportDesk — Ticket Management System
+### SupportDesk | Ticket Management System
 
 **[View Repository](https://github.com/ibrahimdvn/supportdesk)**
 
 A web-based support ticket management system designed around user authentication, role-based access control, and structured ticket management workflows.
 
-**Technical highlights:**
+**Technical Highlights:**
 - Role-based authentication and authorization
 - REST API development
 - Relational data modeling
