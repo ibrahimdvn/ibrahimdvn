@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://canyazilim.netlify.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"></a>
+  <a href="https://canyazilim.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"></a>
   <a href="mailto:ibrahimcanduven1@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"></a>
   <a href="https://github.com/ibrahimdvn" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
 </p>
@@ -128,7 +128,7 @@ I'm interested in collaborating with international teams and exploring opportuni
 I'm particularly interested in remote opportunities and technology-driven companies across Europe.
 
 <p align="left">
-  <a href="https://canyazilim.netlify.app" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+  <a href="https://canyazilim.vercel.app/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
   &nbsp;&nbsp;&nbsp;
