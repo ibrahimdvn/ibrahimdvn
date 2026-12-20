@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/banner.jpeg" alt="İbrahim Can Düven | Full-Stack Developer" width="100%">
+  <img src="assets/banner.jpeg" alt="İbrahim Can Düven | Aspiring AI Engineer" width="100%">
 </p>
 
 <h1 align="center">İbrahim Can Düven</h1>
 
-<h3 align="center">Backend-Focused Full-Stack Developer | Web Technologies & API Architecture </h3>
+<h3 align="center">Aspiring AI Engineer | Python, REST API & Backend Development</h3>
 
 <p align="center">
-  Building web applications with a focus on backend architecture, API development, database design, and maintainable software.
+  Building data-driven software and backend architectures with a focus on Python, RESTful APIs, and AI-powered solutions.
 </p>
 
 <p align="center">
@@ -20,20 +20,20 @@
 
 ## About Me
 
-I'm **İbrahim Can Düven**, a Full-Stack Developer focused on building structured, maintainable, and database-driven web applications.
+I'm **İbrahim Can Düven**, a Computer Programming graduate aiming to become an **AI Engineer**.
 
-My primary interests lie in backend engineering, application architecture, RESTful API development, relational database design, and creating functional user experiences through modern web technologies.
+I have experience in **Python, REST API, and MySQL development**, collaborating within international teams, and troubleshooting system-level issues. My focus is on developing **data-driven AI solutions** and building structured, maintainable backend applications.
 
-I hold an Associate Degree in Computer Programming from **Hitit University** and participated in the Erasmus+ exchange program in **Šiauliai, Lithuania**. This international experience strengthened my adaptability and interest in working within multicultural and international technology environments.
+I hold an Associate's Degree in Computer Programming from **Hitit University** and participated in the Erasmus+ Exchange Program at **Šiauliai University, Lithuania**. This international experience strengthened my adaptability and analytical approach to solving problems in multicultural environments.
 
 I approach software development with an emphasis on understanding problems, designing practical solutions, writing maintainable code, and continuously improving my technical skills.
 
 **Current Focus:**
-- Full-stack web application development
-- Backend architecture and RESTful API design
-- SQL, relational database modeling, and query optimization
-- Python programming and data analytics
-- Software engineering principles and development workflows
+- AI Engineering, Large Language Models (LLMs), and prompt engineering
+- AI agents, workflow concepts, and API integration
+- Backend architecture and RESTful API development
+- Python programming and fundamentals of data analysis
+- System-level troubleshooting and maintainable software design
 
 ---
 
@@ -41,10 +41,10 @@ I approach software development with an emphasis on understanding problems, desi
 
 | Category | Technologies |
 | :--- | :--- |
-| **Backend** | ![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=777BB4) ![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=FF2D20) ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![Django](https://img.shields.io/badge/Django-0F172A?style=flat-square&logo=django&logoColor=44B78B) |
-| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1) |
-| **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=1572B6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4) |
-| **Tools & DevOps** | ![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032) ![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=fastapi&logoColor=2DD4BF) |
+| **AI & Automation (Fundamentals)** | ![LLMs](https://img.shields.io/badge/LLMs-0F172A?style=flat-square&logo=openai&logoColor=2DD4BF) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0F172A?style=flat-square&logo=markdown&logoColor=38BDF8) ![AI Agents](https://img.shields.io/badge/AI_Agents_&_Workflows-0F172A?style=flat-square&logo=n8n&logoColor=FF6D5A) ![API Integration](https://img.shields.io/badge/API_Integration-0F172A?style=flat-square&logo=fastapi&logoColor=2DD4BF) |
+| **Programming & Development** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933) ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=777BB4) |
+| **Backend, Data & Tools** | ![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=postman&logoColor=FF6C37) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8) ![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=FF2D20) ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032) ![Data Analysis](https://img.shields.io/badge/Data_Analysis-0F172A?style=flat-square&logo=pandas&logoColor=44B78B) |
+| **Systems & Networks** | ![Windows](https://img.shields.io/badge/Windows_OS_Admin-0F172A?style=flat-square&logo=windows&logoColor=0078D6) ![Networking](https://img.shields.io/badge/TCP%2FIP_%7C_DNS_%7C_DHCP_%7C_LAN%2FWAN-0F172A?style=flat-square&logo=cisco&logoColor=1BA0D7) ![Troubleshooting](https://img.shields.io/badge/HW_%26_SW_Troubleshooting-0F172A?style=flat-square&logo=linux&logoColor=FFFFFF) |
 
 ---
 
@@ -110,20 +110,20 @@ A web-based support ticket management system designed around user authentication
 
 ## Beyond Web Development
 
-I'm also expanding my knowledge in areas that connect software engineering with data and intelligent systems:
+I'm expanding my knowledge in areas that connect software engineering with data and intelligent systems:
 
-- **Data Analytics:** Data analysis, SQL, Python, and statistical thinking.
-- **Machine Learning:** Supervised and unsupervised learning fundamentals.
-- **Deep Learning:** Artificial neural networks and model development.
-- **Artificial Intelligence:** Understanding intelligent systems and their practical applications.
+- **AI & Automation:** Large Language Models (LLMs), prompt engineering, AI agents, and workflow concepts.
+- **Data Analytics:** Data analysis fundamentals, SQL, Python, and statistical thinking.
+- **Machine Learning & Deep Learning:** Core learning concepts, artificial neural networks, and model integration.
+- **System-Level Thinking:** Root cause analysis, operational accuracy, and infrastructure troubleshooting.
 
-My goal is to develop a strong software engineering foundation while gradually expanding into data-driven and AI-powered applications.
+My goal is to pair a strong backend and API foundation with practical, data-driven AI applications.
 
 ---
 
 ## Let's Connect
 
-I'm interested in collaborating with international development teams and exploring opportunities in full-stack and backend software development.
+I'm interested in collaborating with international teams and exploring opportunities in **AI Engineering**, **Python / Backend Development**, and **data-driven software systems**.
 
 I'm particularly interested in remote opportunities and technology-driven companies across Europe.
 
